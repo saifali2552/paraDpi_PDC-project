@@ -1,0 +1,25 @@
+# Build output
+target/
+
+# Downloaded tools (MPJ Express distribution etc.) - see README for download steps
+tools/
+
+# Generated packet captures can be large; regenerate them with the "generate" command
+*.pcap
+!src/test/resources/**/*.pcap
+!samples/protocol-demo.pcap
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# MPJ Express runtime logs
+mpj*.log
+logs/
+
+# macOS Finder metadata
+.DS_Store
